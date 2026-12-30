@@ -116,7 +116,7 @@ h3{line-height:1.25}
 .open-links a{display:inline-flex;align-items:center;gap:7px;font-weight:700;color:#fff;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:4px;width:fit-content}
 .open-links a:hover{color:#ffd2ab}
 .open-links span{font-size:.76rem;color:#9fb7b1;line-height:1.5}
-.more-work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.more-work{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:22px}
 .more-work article{border-top:2px solid var(--ink);padding-top:17px}
 .more-work h3{font-family:var(--font-display);font-size:1.4rem;font-weight:600;letter-spacing:-.015em;margin:11px 0 7px}
 .more-work p{font-size:.89rem;color:var(--muted);line-height:1.62;margin:0}
